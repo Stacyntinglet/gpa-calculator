@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student GPA Calculator</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="calculator.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- Header -->
+        <header>
+            <h1>Student GPA Calculator</h1>
+            <p>
+                Enter your CA marks and Examination marks to calculate
+                your final score, grade, and GPA.
+            </p>
+        </header>
+
+        <!-- Student Information -->
+        <section class="student-info">
+
+            <h2>Student Information</h2>
+
+            <div class="form-group">
+                <label for="studentName">Student Name</label>
+                <input
+                    type="text"
+                    id="studentName"
+                    placeholder="Enter your full name"
+                >
+            </div>
+
+            <div class="form-group">
+                <label for="numCourses">Number of Courses</label>
+                <input
+                    type="number"
+                    id="numCourses"
+                    min="1"
+                    placeholder="e.g. 6"
+                >
+            </div>
+
+            <button id="generateCourses">
+                Generate Course Fields
+            </button>
+
+        </section>
+
+        <!-- Dynamic Course Inputs -->
+        <section class="courses-section">
+
+            <h2>Course Details</h2>
+
+            <div id="coursesContainer"></div>
+
+        </section>
+
+        <!-- Buttons -->
+        <section class="action-buttons">
+
+            <button id="calculateBtn">
+                Calculate GPA
+            </button>
+
+            <button id="resetBtn">
+                Reset
+            </button>
+
+        </section>
+
+        <!-- Results -->
+        <section class="results">
+
+            <h2>Student Report</h2>
+
+            <table id="resultsTable">
+
+                <thead>
+                    <tr>
+                        <th>Course</th>
+                        <th>CA Mark</th>
+                        <th>Exam Mark</th>
+                        <th>Final Score</th>
+                        <th>Credit</th>
+                        <th>Grade</th>
+                        <th>Grade Point</th>
+                        <th>Total Points</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <!-- JavaScript will insert results here -->
+                </tbody>
+
+            </table>
+
+        </section>
+
+        <!-- GPA Summary -->
+        <section class="summary">
+
+            <div class="summary-card">
+                <h3>Total Credits</h3>
+                <p id="totalCredits">0</p>
+            </div>
+
+            <div class="summary-card">
+                <h3>Total Grade Points</h3>
+                <p id="totalGradePoints">0</p>
+            </div>
+
+            <div class="summary-card">
+                <h3>Average Score</h3>
+                <p id="averageScore">0</p>
+            </div>
+
+            <div class="summary-card">
+                <h3>GPA</h3>
+                <p id="gpa">0.00</p>
+            </div>
+
+            <div class="summary-card">
+                <h3>Performance</h3>
+                <p id="performance">-</p>
+            </div>
+
+        </section>
+
+    </div>
+
+    <!-- JavaScript -->
+    <script src="gpac.js"></script>
+
+</body>
+</html>
